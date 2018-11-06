@@ -4,7 +4,7 @@
 
  <li>Leer y grabar archivos de audio.</li>
  <li>Análisis de señales de audio mediante la Transformada de Fourier discreta e instantánea.</li>
- <li>Análisis de señales de audio mediante a gráficos (espectrograma y Transformada de Fourier).</li>
+ <li>Análisis de señales de audio mediante gráficos (espectrograma y Transformada de Fourier).</li>
  <li>Implementación de filtros para eliminar ruidos.</li>
 
 
