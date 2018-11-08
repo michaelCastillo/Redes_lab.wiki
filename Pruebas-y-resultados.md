@@ -7,7 +7,7 @@
 
 <h3> Resultados </h3> 
 <p>Debido a la gran cantidad de gráficos, en esta sección se mostrarán dos audios otorgados por la coordinación, y uno grabado por nosotros. Para el primero, se utiliza ook.wav, dando los siguientes resultados</p>
-[[(https://github.com/michaelCastillo/Redes_lab/blob/feature/filter/plots/Figure_1.png]]
+[[https://github.com/michaelCastillo/Redes_lab/blob/feature/filter/plots/Figure_1.png]]
 [[(https://github.com/michaelCastillo/Redes_lab/blob/feature/filter/plots/Figure_2.png|Pruebas y resultados]]
 [[(https://github.com/michaelCastillo/Redes_lab/blob/feature/filter/plots/Figure_3.png|alt=octocat]]
 [[(https://github.com/michaelCastillo/Redes_lab/blob/feature/filter/plots/Figure_4.png|alt=octocat]]
