@@ -7,5 +7,11 @@
  <li>Análisis de señales de audio mediante gráficos (espectrograma y Transformada de Fourier).</li>
  <li>Implementación de filtros para eliminar ruidos.</li>
 
+<h3> Integrantes </h3>
+<ul>
+  <li> Sebastián Garay </li>
+  <li> Nicole Reyes </li>
+  <li> Michael Castillo </li>
+</ul>
 
 
