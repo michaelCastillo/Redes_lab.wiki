@@ -7,10 +7,16 @@
 
 <h3> Resultados </h3> 
 <p>Debido a la gran cantidad de gráficos, en esta sección se mostrarán dos audios otorgados por la coordinación, y uno grabado por nosotros. Para el primero, se utiliza ook.wav, dando los siguientes resultados</p>
-[[https://github.com/michaelCastillo/Redes_lab/blob/feature/filter/plots/Figure_1.png]]
-[[https://github.com/michaelCastillo/Redes_lab/blob/feature/filter/plots/Figure_2.png]]
-[[https://github.com/michaelCastillo/Redes_lab/blob/feature/filter/plots/Figure_3.png]]
-[[https://github.com/michaelCastillo/Redes_lab/blob/feature/filter/plots/Figure_4.png]]
+[[https://github.com/michaelCastillo/Redes_lab/blob/feature/filter/plots/Figure_1ook.png]]
+[[https://github.com/michaelCastillo/Redes_lab/blob/feature/filter/plots/Figure_2ook.png]]
+[[https://github.com/michaelCastillo/Redes_lab/blob/feature/filter/plots/Figure_3ook.png]]
+[[https://github.com/michaelCastillo/Redes_lab/blob/feature/filter/plots/Figure_4ook.png]]
+<p> En cuanto a los audios grabados por nosotros, se muestra a continuación un audio en donde se habla de fondo, y se aplaude hacia el final </p>
+[[https://github.com/michaelCastillo/Redes_lab/blob/feature/filter/plots/Figure_1s.png]]
+[[https://github.com/michaelCastillo/Redes_lab/blob/feature/filter/plots/Figure_2s.png]]
+[[https://github.com/michaelCastillo/Redes_lab/blob/feature/filter/plots/Figure_3s.png]]
+[[https://github.com/michaelCastillo/Redes_lab/blob/feature/filter/plots/Figure_4s.png]]
+
 
 
  
