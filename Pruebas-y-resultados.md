@@ -17,6 +17,7 @@
 [[https://github.com/michaelCastillo/Redes_lab/blob/feature/filter/plots/Figure_3s.png]]
 [[https://github.com/michaelCastillo/Redes_lab/blob/feature/filter/plots/Figure_4s.png]]
 
+<p> Se puede apreciar en los gráficos la señal, la transformada y el espectrograma de cada audio, además como el uso de los filtros bajo paso, paso alto y paso banda, mostrando visualmente como afectan en las señales. Gracias a esto, se logra un mejor entendimiento de la transformada y que implica, así como de tener el gráfico del espectrograma, el cual nos indica la densidad de las frecuencias en la señal, donde el color amarillo indica que hay mayor concentración de estas. Además, con los gráficos de los filtros, se nos da una idea de como estos funcionan, y que frecuencias cortan cada uno de ellos.
 
 
  
