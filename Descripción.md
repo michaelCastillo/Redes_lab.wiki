@@ -16,12 +16,5 @@
       <li> Paso alto </li>
     </ul>
   </li>
-  <li> Modulación Analógica:
-    <ul>
-      <li> Modulación AM </li>
-      <li> Modulación FM </li>
-    </ul>
- </li>
- <li> Demodulación AM </li>
 </ol>
 <hr/>
