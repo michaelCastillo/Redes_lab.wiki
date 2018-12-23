@@ -1,5 +1,5 @@
- * [Home](https://github.com/michaelCastillo/Redes_lab/wiki)
-  * [Entregable 1]
+ * [Inicio](https://github.com/michaelCastillo/Redes_lab/wiki)
+  * [Entregable 1] (https://github.com/michaelCastillo/Redes_lab/wiki/Parte-1)
     *[Descripción](https://github.com/michaelCastillo/Redes_lab/wiki/Descripci%C3%B3n)
   * [Usage](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
     * [Tutorial mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
