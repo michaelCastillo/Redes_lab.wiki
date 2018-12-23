@@ -10,8 +10,10 @@ el desarrollo de todo lo que se realiza específicamente en la parte 2 de este l
   <li align="justify"> 
   Convolución : La convolución se describe como una operación matemática que combina dos señales para producir una tercera. Permite obtener la señal de salida en un sistema a partir de una señal de entrada y la respuesta al impulso. La cual tiene a siguiente ecuación.
   </li>
- <li>Teorema del Muestreo de Nyquist: Teorema que indica que para recuperar una señal discreta de manera correcta, se debe muestrear al menos al doble de la frecuencia máxima de la señal.
+ <li>Teorema del Muestreo de Nyquist: Teorema que indica que para recuperar una señal discreta de manera correcta, se debe muestrear al menos al doble de la frecuencia máxima de la señal:
  </li>
+<p align="center">[[https://github.com/michaelCastillo/Redes_lab/blob/master/nyquist.gif]]</p>
+En donde fs es la frecuencia de muestreo y fm es la frecuencia máxima de la señal.
   <li> 
     <p align="justify">Modulación AM: La modulación AM se refiere a que a través de una señal portadora periódica con una amplitud determinada se transforma la señal con la información cambiando su amplitud y de este modo se logra enviar la información a través de los cambios de amplitud de la señal resultante. </p>
     <p> Específicamente se realiza una convolución entre las dos señales y se obtiene una señal resultante. </p>
