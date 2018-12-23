@@ -1,13 +1,40 @@
 ## Pruebas
 Para las siguientes pruebas, se utilizan los archivos de ejemplo entregados por la coordinación. En este caso, analizaremos dos archivos, ook.wav y handel.wav. Comenzando primero con ook: 
 
+
 Primero, se grafíca la amplitud respecto al tiempo, y la transformada de Fourier de la señal.
 ![](https://github.com/michaelCastillo/Redes_lab/blob/feature/fmTest/plots/ookAM1.png)
+
 
 Luego, se grafíca la señal portadora. En este caso, un coseno con frecuencia de 10.000 Hz
 ![](https://github.com/michaelCastillo/Redes_lab/blob/feature/fmTest/plots/ookAM2.png)
 
-Después se grafíca la señal
+
+Después se grafíca la señal modulada en la portadora.
 ![](https://github.com/michaelCastillo/Redes_lab/blob/feature/fmTest/plots/ookAM3.png)
 
+
+Finalmente, se grafíca la demodulación de la señal.
 ![](https://github.com/michaelCastillo/Redes_lab/blob/feature/fmTest/plots/ookAM4.png)
+
+
+Ahora siguiendo con el audio handel:
+
+
+Primero, se grafíca la amplitud respecto al tiempo, y la transformada de Fourier de la señal.
+![](https://github.com/michaelCastillo/Redes_lab/blob/feature/fmTest/plots/ookAM1.png)
+
+
+Luego, se grafíca la señal portadora. En este caso, un coseno con frecuencia de 15.000 Hz
+![](https://github.com/michaelCastillo/Redes_lab/blob/feature/fmTest/plots/ookAM2.png)
+
+
+Después se grafíca la señal modulada en la portadora.
+![](https://github.com/michaelCastillo/Redes_lab/blob/feature/fmTest/plots/ookAM3.png)
+
+
+Finalmente, se grafíca la demodulación de la señal.
+![](https://github.com/michaelCastillo/Redes_lab/blob/feature/fmTest/plots/ookAM4.png)
+
+## Análisis de los resultados
+Al realizar la modulación de las señales, se aprecia la transformada de Fourier (pasandola a convolución) proyecta la señal original duplicandola y centrandola en la señal portadora. Además, se aprecia como afecta la interpolación a la señal,
