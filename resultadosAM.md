@@ -1,1 +1,1 @@
-[[https://github.com/michaelCastillo/Redes_lab/blob/feature/filter/plots/ookAM1.png]]
+![](https://github.com/michaelCastillo/Redes_lab/blob/feature/fmTest/plots/ookAM1.png)
