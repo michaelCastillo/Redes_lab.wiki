@@ -15,7 +15,7 @@ el desarrollo de todo lo que se realiza específicamente en la parte 2 de este l
     <p> Específicamente se realiza una convolución entre las dos señales y se obtiene una señal resultante. </p>
   </li>
   <li align="justify">
-    Demodulación: Es el proceso de recuperar el contenido de la información transportada por la señal modulada, en otras palabras, se extrae la señal original que contiene información de la onda portadora.
+    Demodulación: Es el proceso de recuperar el contenido de la información transportada por la señal modulada, en otras palabras, se extrae la señal original que contiene la información de la onda portadora.
   </li>
   <li>
     <p align="justify"> Modulación FM: Este tipo de modulación realiza una transformación de la señal que tiene la información a través de su frecuencia, alterando así su frecuencia para que a través de ella se transmita la información. Se realiza a través de la siguiente ecuación: </p>
