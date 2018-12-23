@@ -7,8 +7,8 @@ el desarrollo de todo lo que se realiza específicamente en la parte 2 de este l
 
 <ol>
   <li align="justify"> Modulación: El concepto de modulación corresponde al conjunto de técnicas que se utilizan para transportar información, en palabras simples se puede decir que el proceso de modulación es una una transformación en donde, para nuestro caso a través de una señal portadora periódica con una frecuencia y amplitud determinadas se logra transformar otra señal para que cambie su comportamiento de amplitud o frecuencia y así siga el mismo que el de dicha portadora.</li>
-  <li> 
-  Convolución : La convolución es describe como una operación matemática que combina dos señales para producir una tercera. Permite obtener la señal de salida en un sistema a partir de una señal de entrada y la respuesta al impulso.
+  <li align="justify"> 
+  Convolución : La convolución se describe como una operación matemática que combina dos señales para producir una tercera. Permite obtener la señal de salida en un sistema a partir de una señal de entrada y la respuesta al impulso.
   </li>
   <li> 
     <p align="justify">Modulación AM: La modulación AM se refiere a que a través de una señal portadora periódica con una amplitud determinada se transforma la señal con la información cambiando su amplitud y de este modo se logra enviar la información a través de los cambios de amplitud de la señal resultante. </p>
