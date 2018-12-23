@@ -16,8 +16,9 @@ el desarrollo de todo lo que se realiza específicamente en la parte 2 de este l
 En donde fs es la frecuencia de muestreo y fm es la frecuencia máxima de la señal.
   <li> 
     <p align="justify">Modulación AM: La modulación AM se refiere a que a través de una señal portadora periódica con una amplitud determinada se transforma la señal con la información cambiando su amplitud y de este modo se logra enviar la información a través de los cambios de amplitud de la señal resultante. </p>
-    <p> Específicamente se realiza una convolución entre las dos señales y se obtiene una señal resultante. </p>
+    <p align="justify"> Específicamente se realiza una convolución entre las dos señales y se obtiene una señal resultante. Se realiza a través de la siguiente ecuación: </p>
   </li>
+<p align="center">[[https://github.com/michaelCastillo/Redes_lab/blob/master/am.gif]]</p>
   <li align="justify">
     Demodulación: Es el proceso de recuperar el contenido de la información transportada por la señal modulada, en otras palabras, se extrae la señal original que contiene la información de la onda portadora.
   </li>
