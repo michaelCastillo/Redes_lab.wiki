@@ -1,1 +1,1 @@
-análisis
+En esta sección, se muestran los resultados de las pruebas y un análisis de estos.
