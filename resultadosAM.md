@@ -37,4 +37,4 @@ Finalmente, se grafíca la demodulación de la señal.
 ![](https://github.com/michaelCastillo/Redes_lab/blob/feature/fmTest/plots/handelAM4.png)
 
 ## Análisis de los resultados
-Al realizar la modulación de las señales, se aprecia la transformada de Fourier (pasandola a convolución) proyecta la señal original duplicandola y centrandola en la señal portadora. Además, en el caso del audio handel.wav, se aprecia que se debe interpolar la señal, debido a que es más larga que la portadora
+Al realizar la modulación de las señales, se aprecia la transformada de Fourier (pasandola a convolución) proyecta la señal original duplicandola y centrandola en la señal portadora. Además, en el caso del audio handel.wav, se aprecia que se debe interpolar la señal, debido a que es más larga que la portadora. Finalmente destacar que la modulación es todo un éxito, y si se compara tanto en el gráfico de amplitud vs tiempo como en el de la transformada de Fourier con los gráficos de la señal original, se aprecia claramente una similitud entre ellos.
