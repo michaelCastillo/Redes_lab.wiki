@@ -1,6 +1,8 @@
  * [Inicio](https://github.com/michaelCastillo/Redes_lab/wiki)
   * [Entregable 1](https://github.com/michaelCastillo/Redes_lab/wiki/Parte-1)
     * [Descripción](https://github.com/michaelCastillo/Redes_lab/wiki/Descripci%C3%B3n)
+    * [Funcionamiento](https://github.com/michaelCastillo/Redes_lab/wiki/Funcionamiento)
+    * [Pruebas y resultados](https://github.com/michaelCastillo/Redes_lab/wiki/Pruebas-y-resultados)
   * [Entregable 2](https://github.com/michaelCastillo/Redes_lab/wiki/Parte-2)
     * [Introducción]
     * [Conceptos clave]
