@@ -1,4 +1,4 @@
-<h1> Que realiza ? </h1>
+<h1>¿Qué realiza? </h1>
 <p> Para la segunda entrega se presentan las siguientes características o funcionalidades: </p>
 <ol> 
   <li> Modulación AM</li>
