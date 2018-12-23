@@ -4,7 +4,7 @@
 <h2> Funcionamiento </h2> 
 <p> La modulación FM tranforma la señal en su frecuencia de forma tal que la información que se quiere enviar desde un punto a otro a través de cierto canal está contenida en el cambio de la frecuencia de la señal resultante. </p>
 <p> Específicamente el cálculo de la señal resultante se obtiene a través de la siguiente fórmula</p> 
-![Modulación FM](https://www.monografias.com/trabajos52/modulacion-angular-y-am/Image4739.gif)
+![Modulación FM](https://raw.githubusercontent.com/michaelCastillo/Redes_lab/master/FMformula.gif)
 
 <h2> Ventajas y desventajas </h2>
 <p> Este tipo de modulación al ser simple tanto conceptualmente como en aplicación tiene una serie de ventajas y desventajas que son expuestas en los puntos siguientes.
