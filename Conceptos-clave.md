@@ -11,9 +11,13 @@ el desarrollo de todo lo que se realiza específicamente en la parte 2 de este l
   Convolución : La convolución 
   </li>
   <li> 
-<p>Modulación AM: La modulación AM se refiere a que a través de una señal portadora periódica con una amplitud determinada se transforma la señal con la información cambiando su amplitud y de este modo se logra enviar la información a través de los cambios de amplitud de la señal resultante. </p>
-<p> Específicamente se realiza una convolución entre las dos señales y se obtiene una señal resultante. </p>
-</li>
+    <p>Modulación AM: La modulación AM se refiere a que a través de una señal portadora periódica con una amplitud determinada se transforma la señal con la información cambiando su amplitud y de este modo se logra enviar la información a través de los cambios de amplitud de la señal resultante. </p>
+    <p> Específicamente se realiza una convolución entre las dos señales y se obtiene una señal resultante. </p>
+  </li>
+  <li>
+    <p> Modulación FM: Este tipo de modulación realiza una transformación de la señal que tiene la información a través de su frecuencia, alterando así su frecuencia para que a través de ella se transmita la información. Se realiza a través de la siguiente ecuación: </p>
+    <p> Insertar imágen </p> 
+  </li>
 
 
 </ol>
