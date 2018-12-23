@@ -10,7 +10,7 @@
     * [Desarrollo](https://github.com/michaelCastillo/Redes_lab/wiki/Desarrollo)
       * [Modulación & demodulación AM]
       * [Modulación FM]
-    * [Análisis]
+    * [Análisis](https://github.com/michaelCastillo/Redes_lab/wiki/Pruebas-y-an%C3%A1lisis)
       * [Modulación & demodulación AM]
       * [Modulación FM]
 
