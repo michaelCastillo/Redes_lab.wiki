@@ -5,7 +5,7 @@
     * [Pruebas y resultados](https://github.com/michaelCastillo/Redes_lab/wiki/Pruebas-y-resultados)
   * [Entregable 2](https://github.com/michaelCastillo/Redes_lab/wiki/Parte-2)
     * [Introducción]
-    * [Conceptos clave]
+    * [Conceptos clave](https://github.com/michaelCastillo/Redes_lab/wiki/Conceptos-clave)
     * [Desarrollo]
       * [Modulación & demodulación AM]
       * [Modulación FM]
