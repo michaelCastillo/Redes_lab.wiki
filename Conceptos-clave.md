@@ -5,15 +5,15 @@ el desarrollo de todo lo que se realiza específicamente en la parte 2 de este l
 
 <h3> Conceptos clave: </h3>
 
-<ul>
-  <ul> Modulación: El concepto de modulación corresponde al conjunto de técnicas que se utilizan para transportar información, en palabras simples se puede decir que el proceso de modulación es una una transformación en donde, para nuestro caso a través de una señal portadora periódica con una frecuencia y amplitud determinadas se logra transformar otra señal para que cambie su comportamiento de amplitud o frecuencia y así siga el mismo que el de dicha portadora.</ol>
-  <ul> 
+<ol>
+  <li> Modulación: El concepto de modulación corresponde al conjunto de técnicas que se utilizan para transportar información, en palabras simples se puede decir que el proceso de modulación es una una transformación en donde, para nuestro caso a través de una señal portadora periódica con una frecuencia y amplitud determinadas se logra transformar otra señal para que cambie su comportamiento de amplitud o frecuencia y así siga el mismo que el de dicha portadora.</ol>
+  <li> 
   Convolución : La convolución 
-  </ul>
-  <ul> 
+  </li>
+  <li> 
 <p>Modulación AM: La modulación AM se refiere a que a través de una señal portadora periódica con una amplitud determinada se transforma la señal con la información cambiando su amplitud y de este modo se logra enviar la información a través de los cambios de amplitud de la señal resultante. </p>
 <p> Específicamente se realiza una convolución entre las dos señales y se obtiene una señal resultante. </p>
-</ul>
+</li>
 
 
-</ul>
+</ol>
