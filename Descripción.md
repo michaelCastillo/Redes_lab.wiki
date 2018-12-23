@@ -1,6 +1,6 @@
 <hr/>
 <h1> Que realiza ? </h1>
-<p> El presente proyecto en la versión actual presenta las siguientes caracteristicas o funcionalidades: </p>
+<p> Para esta primera entrega se presentan las siguientes características o funcionalidades: </p>
 <ol> 
   <li> Grabar audio </li>
   <li> Reproducir audio </li>
