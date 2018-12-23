@@ -1,6 +1,7 @@
 ## Pruebas
-Para las siguientes pruebas, se utilizan los archivos de ejemplo entregados por la coordinación. En este caso, analizaremos dos archivos, ook.wav y handel.wav. Comenzando primero con ook: 
+Para las siguientes pruebas, se utilizan los archivos de ejemplo entregados por la coordinación. En este caso, analizaremos dos archivos, ook.wav y handel.wav.
 
+### Ook
 
 Primero, se grafíca la amplitud respecto al tiempo, y la transformada de Fourier de la señal.
 ![](https://github.com/michaelCastillo/Redes_lab/blob/feature/fmTest/plots/ookAM1.png)
@@ -17,8 +18,7 @@ Después se grafíca la señal modulada en la portadora.
 Finalmente, se grafíca la demodulación de la señal.
 ![](https://github.com/michaelCastillo/Redes_lab/blob/feature/fmTest/plots/ookAM4.png)
 
-
-Ahora siguiendo con el audio handel:
+### Handel
 
 
 Primero, se grafíca la amplitud respecto al tiempo, y la transformada de Fourier de la señal.
