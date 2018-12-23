@@ -14,7 +14,9 @@ Donde:
   <li>f(t): Señal contenedora de la información.</li>
 </ul>
 
-Entonces, el cambio que se hace como se puede apreciar en la fórmula no es esta vez en la amplitud, sino que se hace un cambio en la frecuencia de la función cosenoidal portadora. 
+Entonces, el cambio que se hace como se puede apreciar en la fórmula no es esta vez en la amplitud, sino que se hace un cambio en la frecuencia de la función cosenoidal portadora. En el siguiente ejemplo se puede apreciar de mejor manera el efecto de aplicar una modulación FM a una señal. 
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/df/Frequency-modulation.png" />
+<br/>
 
 <h2> Ventajas y desventajas </h2>
 <p> Este tipo de modulación al ser simple tanto conceptualmente como en aplicación tiene una serie de ventajas y desventajas que son expuestas en los puntos siguientes.
