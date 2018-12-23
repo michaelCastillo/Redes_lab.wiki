@@ -5,6 +5,7 @@
 <p> La modulación FM tranforma la señal en su frecuencia de forma tal que la información que se quiere enviar desde un punto a otro a través de cierto canal está contenida en el cambio de la frecuencia de la señal resultante. </p>
 <p> Específicamente el cálculo de la señal resultante se obtiene a través de la siguiente fórmula</p> 
 <img src ="https://raw.githubusercontent.com/michaelCastillo/Redes_lab/master/FMformula.gif"/>
+<br/>
 Donde: 
 <ul>
   <li>A: Amplitud de la función cosenoidal </li>
