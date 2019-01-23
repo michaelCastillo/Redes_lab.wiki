@@ -16,4 +16,6 @@
   * [Entregable 3](https://github.com/michaelCastillo/Redes_lab/wiki/Parte-3)
     * [Introducción](https://github.com/michaelCastillo/Redes_lab/wiki/Introduccion)
     * [Descripción](https://github.com/michaelCastillo/Redes_lab/wiki/Descripcion)
+    * [Conceptos clave](https://github.com/michaelCastillo/Redes_lab/wiki/Conceptos-clave.)
+
 
