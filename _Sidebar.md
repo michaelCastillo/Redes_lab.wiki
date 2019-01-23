@@ -4,7 +4,7 @@
     * [Funcionamiento](https://github.com/michaelCastillo/Redes_lab/wiki/Funcionamiento)
     * [Pruebas y resultados](https://github.com/michaelCastillo/Redes_lab/wiki/Pruebas-y-resultados)
   * [Entregable 2](https://github.com/michaelCastillo/Redes_lab/wiki/Parte-2)
-    * [Introducción](https://github.com/michaelCastillo/Redes_lab/wiki/Introduccion)
+    * [Introducción](https://github.com/michaelCastillo/Redes_lab/wiki/Introduccion.)
     * [Descripción](https://github.com/michaelCastillo/Redes_lab/wiki/Descripcion.)
     * [Conceptos clave](https://github.com/michaelCastillo/Redes_lab/wiki/Conceptos-clave)
     * [Desarrollo](https://github.com/michaelCastillo/Redes_lab/wiki/Desarrollo)
@@ -14,6 +14,6 @@
       * [Modulación & demodulación AM](https://github.com/michaelCastillo/Redes_lab/wiki/An%C3%A1lisis)
       * [Modulación FM](https://github.com/michaelCastillo/Redes_lab/wiki/An%C3%A1lisis-FM)
   * [Entregable 3](https://github.com/michaelCastillo/Redes_lab/wiki/Parte-3)
-    * [Introducción](https://github.com/michaelCastillo/Redes_lab/wiki/Introducción.)
+    * [Introducción](https://github.com/michaelCastillo/Redes_lab/wiki/Introducción)
     * [Descripción](https://github.com/michaelCastillo/Redes_lab/wiki/Descripcion)
 
