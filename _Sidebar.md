@@ -18,6 +18,6 @@
     * [Descripción](https://github.com/michaelCastillo/Redes_lab/wiki/Descripcion)
     * [Conceptos clave](https://github.com/michaelCastillo/Redes_lab/wiki/Conceptos-clave.)
     * [Desarrollo](https://github.com/michaelCastillo/Redes_lab/wiki/Desarrollo-Entrega-3)
-      * [Modulación & demodulación AM](https://github.com/michaelCastillo/Redes_lab/wiki/Modulaci%C3%B3n-elegida)
+      * [Modulación ASK](https://github.com/michaelCastillo/Redes_lab/wiki/Modulaci%C3%B3n-elegida)
 
 
