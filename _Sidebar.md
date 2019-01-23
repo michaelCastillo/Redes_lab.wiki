@@ -13,6 +13,6 @@
     * [Análisis](https://github.com/michaelCastillo/Redes_lab/wiki/Pruebas-y-an%C3%A1lisis)
       * [Modulación & demodulación AM](https://github.com/michaelCastillo/Redes_lab/wiki/An%C3%A1lisis)
       * [Modulación FM](https://github.com/michaelCastillo/Redes_lab/wiki/An%C3%A1lisis-FM)
-  * [Entregable 3](https://github.com/michaelCastillo/Redes_lab/wiki/Hito-3)
+  * [Entregable 3](https://github.com/michaelCastillo/Redes_lab/wiki/Parte-3)
     * [Descripción](https://github.com/michaelCastillo/Redes_lab/wiki/Descripcion)
 
