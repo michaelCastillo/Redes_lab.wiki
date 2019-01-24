@@ -20,6 +20,6 @@
     * [Desarrollo](https://github.com/michaelCastillo/Redes_lab/wiki/Desarrollo-Entrega-3)
       * [Modulación & demodulación ASK](https://github.com/michaelCastillo/Redes_lab/wiki/Modulaci%C3%B3n-y-Demodulaci%C3%B3n-ASK)
       * [Modulación & demodulación FSK](https://github.com/michaelCastillo/Redes_lab/wiki/Modulaci%C3%B3n-y-Demodulaci%C3%B3n-FSK)
-      * [Proóxima entrega](https://github.com/michaelCastillo/Redes_lab/wiki/Pr%C3%B3xima-entrega)      
+      * [Próxima entrega](https://github.com/michaelCastillo/Redes_lab/wiki/Pr%C3%B3xima-entrega)      
 
 
