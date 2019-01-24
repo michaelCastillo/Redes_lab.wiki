@@ -5,5 +5,4 @@
 <ol> 
   <li> Modulación por frecuencia FSK</li>
   <li> Modulación por amplitud ASK </li>
-  <li> Modulación por cambio de fase PSK</li>
 </ol>
